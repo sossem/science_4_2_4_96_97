@@ -558,10 +558,12 @@
    * 도로 1칸은 아파트 2칸, 공장 1칸은 아파트 3칸의 사람이 살 수 있게 해 준다.
    */
   var BASE_GAS = 20;
+  var ROAD_ICON = '<svg class="road-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M11 3 H21 L30 29 H2 Z" fill="#4b5563"/>' +
+    '<path d="M16 5 V9 M16 13 V18 M16 22 V28" stroke="#fff" stroke-width="2.6"/></svg>';
   var KINDS = {
     forest: { name: '숲', icon: '🌳', cls: 't-forest', gas: -1 },
     apt: { name: '아파트', icon: '🏢', cls: 't-apt', gas: 2, home: 1 },
-    road: { name: '도로', icon: '🚗', cls: 't-road', gas: 3, road: 1 },
+    road: { name: '도로', icon: ROAD_ICON, cls: 't-road', gas: 3, road: 1 },
     factory: { name: '공장', icon: '🏭', cls: 't-factory', gas: 5, work: 1 },
     apt2: { name: '아파트', tool: '전기를 아끼는 아파트', icon: '🏢', cls: 't-apt', gas: 1, home: 1, leaf: 1 },
     road2: { name: '버스길', tool: '버스길', icon: '🚌', cls: 't-road', gas: 1, road: 1, leaf: 1 },
